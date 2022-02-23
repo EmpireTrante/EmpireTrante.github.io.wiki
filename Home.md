@@ -1,0 +1,12 @@
+# empiretrante.github.io
+
+Site web du Jeu de Rôle Amateur [Dans le Ciel de Trante]()
+
+## Crédits photos
+
+
+- https://pixabay.com/photos/bleriot-ix-plane-aviation-4590621/
+- https://pixabay.com/photos/book-literature-holy-side-religion-3351390/
+- https://pixabay.com/photos/hands-open-candle-candlelight-1926414/
+- https://pixabay.com/photos/st-peter-s-square-columns-pillars-1697064/
+- https://pixabay.com/photos/compass-degrees-north-east-south-2946957/
