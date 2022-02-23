@@ -1,6 +1,6 @@
 # empiretrante.github.io
 
-Site web du Jeu de Rôle Amateur [Dans le Ciel de Trante](https://empiretrante.github.io/)
+Site web pour le Jeu de Rôle Amateur [Dans le Ciel de Trante](https://empiretrante.github.io/). En cours de développement.
 
 ## Crédits photos
 
