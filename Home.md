@@ -15,3 +15,4 @@ Site web pour le Jeu de Rôle Amateur [Dans le Ciel de Trante](https://empiretra
 - https://pixabay.com/illustrations/aircraft-drawing-design-early-1326276/
 - https://pixabay.com/photos/andreas-achenbach-sea-ocean-water-85762/
 - https://pixabay.com/illustrations/dice-fate-happiness-heaven-3d-1361436/
+- https://pixabay.com/illustrations/vintage-decor-letter-floral-4910017/
