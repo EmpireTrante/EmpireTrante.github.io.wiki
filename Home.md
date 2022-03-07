@@ -17,3 +17,4 @@ Site web pour le Jeu de Rôle Amateur [Dans le Ciel de Trante](https://empiretra
 - https://pixabay.com/illustrations/dice-fate-happiness-heaven-3d-1361436/
 - https://pixabay.com/illustrations/vintage-decor-letter-floral-4910017/
 - https://pixabay.com/vectors/wizard-old-man-face-white-hair-1293759/
+- https://pixabay.com/vectors/dice-die-cube-gambling-games-3d-149215/
